@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Naeem Shaikh — Software Engineer</title>
+<title>Naeem Shaikh - Software Engineer</title>
 <meta name="description" content="Naeem Shaikh — Full-Stack Developer from Nashik. Building scalable systems with React, Next.js, Node.js.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -149,15 +149,26 @@ img{max-width:100%;display:block}
 .proj-head{padding:16px 20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .proj-head h2{font-family:'Space Grotesk',sans-serif;font-size:20px}
 .proj-head p{font-size:11px;color:var(--muted);max-width:320px}
-.proj-grid{padding:14px 14px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.proj-grid{padding:14px 14px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 @media(max-width:900px){ .proj-grid{grid-template-columns:1fr} }
-@media(min-width:901px) and (max-width:1100px){ .proj-grid{grid-template-columns:repeat(2,1fr)} }
+@media(min-width:901px){ .pcard.featured{grid-column:1 / -1} }
 .pcard{background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:12px;padding:12px;position:relative;overflow:hidden}
 .pnum{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--mint)}
 .pcard h3{font-family:'Space Grotesk',sans-serif;font-size:13px;margin-top:6px}
 .pcard em{font-size:10.5px;color:var(--muted);font-style:normal}
 .pshot{margin-top:10px;border:1px solid rgba(255,255,255,.08);border-radius:8px;overflow:hidden;background:#0A0F0E}
-.pshot img{width:100%;aspect-ratio:1.6;object-fit:cover}
+.pshot img{width:100%;height:auto;display:block;aspect-ratio:auto;object-fit:contain}
+.pdesc{font-size:11px;line-height:1.55;color:var(--muted);margin-top:9px}
+.pvisual{aspect-ratio:1.6;display:flex;align-items:flex-end;padding:12px;background:radial-gradient(circle at 72% 28%,rgba(124,240,181,.18),transparent 32%),linear-gradient(135deg,#0d1915,#08100e 68%,#12261d);position:relative}
+.pvisual:before{content:"PROJECT BRIEF";position:absolute;top:12px;left:12px;font:9px 'JetBrains Mono',monospace;letter-spacing:.14em;color:rgba(156,255,200,.7)}
+.pvisual b{font:700 22px 'Space Grotesk',sans-serif;color:var(--mint);letter-spacing:-.04em;max-width:78%}
+.abac-gallery{display:grid;gap:10px;margin-top:10px}
+.abac-shot{border:1px solid rgba(124,240,181,.18);border-radius:8px;overflow:hidden;background:#0A0F0E}
+.abac-shot-label{padding:7px 10px;font:9px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);border-bottom:1px solid rgba(255,255,255,.08)}
+.abac-shot img{width:100%;height:auto;display:block;aspect-ratio:auto;object-fit:contain;object-position:center}
+.pcard.featured{border-color:rgba(124,240,181,.28);background:linear-gradient(135deg,rgba(124,240,181,.08),rgba(255,255,255,.02) 55%)}
+.featured .pvisual{aspect-ratio:2.6}
+@media(max-width:900px){.featured .pvisual{aspect-ratio:1.6}}
 .ptags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .ptag{font-family:'JetBrains Mono',monospace;font-size:9px;padding:4px 6px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--muted);border-radius:999px}
 .plink{margin-top:8px;display:inline-flex;gap:4px;font-size:11px;color:var(--mint);font-weight:600}
@@ -290,8 +301,8 @@ img{max-width:100%;display:block}
       <div>
         <div class="kicker">About Me</div>
         <h2>I build software<br>that solves<br><span>real problems.</span></h2>
-        <p>I’m a Computer Engineering student and Software Engineer with hands-on experience building full-stack web applications and AI-powered platforms using modern technologies.</p>
-        <p>I’m passionate about clean code, scalable systems, and creating solutions that make an impact.</p>
+        <p>I’m a final-year Computer Engineering student and backend-focused full-stack developer with hands-on experience in REST APIs, secure authentication, database modeling, caching and AI integrations.</p>
+        <p>I enjoy solving engineering problems and building reliable software systems that are clean, scalable and useful.</p>
       </div>
       <div class="about-right">
         <div class="arow"><i>◉</i><div><b>BASED IN</b><br><span>Nashik, Maharashtra, India</span></div></div>
@@ -307,25 +318,38 @@ img{max-width:100%;display:block}
     <div class="card-top"><div class="brand"><b>NAEEM</b> <span>SHAIKH</span></div><button class="menu">Menu <i>→</i></button></div>
     <div class="proj-head">
       <div><div class="kicker">Selected Projects</div><h2>My Projects</h2></div>
-      <p>Real-world applications built with modern technologies. Each project taught me something new and helped me grow as a developer.</p>
+      <p>Four resume-highlighted projects spanning AI products, enterprise material intelligence, access-control research and biomedical ML dashboards.</p>
     </div>
     <div class="proj-grid">
-      <div class="pcard">
+      <div class="pcard featured">
         <div class="pnum">01</div><h3>MindGuard AI</h3><em>AI-Powered Mental Health SaaS Platform</em>
-        <div class="pshot"><img src="assets/mindguard.jpg" alt="MindGuard"></div>
-        <div class="ptags"><span class="ptag">Next.js</span><span class="ptag">Node.js</span><span class="ptag">Express</span><span class="ptag">MongoDB</span><span class="ptag">Redis</span></div>
+        <div class="pshot"><img src="assets/mindguard-dashboard.png" alt="MindGuard AI dashboard"></div>
+        <p class="pdesc">Built REST APIs for AI-assisted chat, therapist booking and Razorpay payment workflows. Implemented JWT authentication, RBAC, rate limiting, database indexing, Redis caching, Docker and CI/CD workflows.</p>
+        <div class="ptags"><span class="ptag">Next.js</span><span class="ptag">Node.js</span><span class="ptag">Express</span><span class="ptag">MongoDB</span><span class="ptag">Redis</span><span class="ptag">Docker</span><span class="ptag">Razorpay</span></div>
         <a class="plink" href="https://github.com/Naeemshaikh09" target="_blank">View Case Study →</a>
       </div>
       <div class="pcard">
-        <div class="pnum">02</div><h3>StayCraft</h3><em>Vacation Rental &amp; Accommodation Platform</em>
-        <div class="pshot"><img src="assets/staycraft.jpg" alt="StayCraft"></div>
-        <div class="ptags"><span class="ptag">React.js</span><span class="ptag">Node.js</span><span class="ptag">Express</span><span class="ptag">MongoDB</span><span class="ptag">Mongoose</span><span class="ptag">Tailwind</span></div>
+        <div class="pnum">02</div><h3>National Material Identity Platform</h3><em>Smart India Hackathon - Enterprise Material Harmonization</em>
+        <div class="pshot"><img src="assets/material-identity-dashboard.png" alt="National Material Identity Platform dashboard"></div>
+        <p class="pdesc">Collaborated on a platform for standardized material codes, AI-assisted attribute extraction and duplicate prevention.</p>
+        <div class="ptags"><span class="ptag">React.js</span><span class="ptag">TypeScript</span><span class="ptag">Python</span><span class="ptag">FastAPI</span><span class="ptag">PostgreSQL</span></div>
         <a class="plink" href="https://github.com/Naeemshaikh09" target="_blank">View Case Study →</a>
       </div>
       <div class="pcard">
-        <div class="pnum">03</div><h3>ShopMERN</h3><em>Full-Stack E-Commerce Application</em>
-        <div class="pshot"><img src="assets/shopmern.jpg" alt="ShopMERN"></div>
-        <div class="ptags"><span class="ptag">React.js</span><span class="ptag">Node.js</span><span class="ptag">Express</span><span class="ptag">MongoDB</span><span class="ptag">Redux Toolkit</span><span class="ptag">Stripe</span></div>
+        <div class="pnum">03</div><h3>Intelligent RBAC to ABAC Migration</h3><em>Final-Year Project - Ongoing</em>
+        <div class="abac-gallery">
+          <div class="abac-shot"><div class="abac-shot-label">01 / Models</div><img src="assets/abac-models.png" alt="ABAC Miner model comparison dashboard"></div>
+          <div class="abac-shot"><div class="abac-shot-label">02 / Metrics</div><img src="assets/abac-metrics.png" alt="ABAC Miner policy validation metrics dashboard"></div>
+        </div>
+        <p class="pdesc">Exploring supervised machine learning to migrate role-based permissions into attribute-based access policies and reduce manual policy configuration.</p>
+        <div class="ptags"><span class="ptag">Supervised ML</span><span class="ptag">RBAC</span><span class="ptag">ABAC</span><span class="ptag">Access Control</span></div>
+        <a class="plink" href="https://github.com/Naeemshaikh09" target="_blank">View Case Study →</a>
+      </div>
+      <div class="pcard">
+        <div class="pnum">04</div><h3>Q-Diagnose</h3><em>Hybrid Quantum-Classical ML Platform</em>
+        <div class="pshot"><img src="assets/q-diagnose-dashboard.png" alt="Q-Diagnose biomedical model evaluation dashboard"></div>
+        <p class="pdesc">Developed React interfaces and reusable dashboard components for biomedical dataset exploration and comparative model evaluation.</p>
+        <div class="ptags"><span class="ptag">React.js</span><span class="ptag">Vite</span><span class="ptag">Python</span><span class="ptag">FastAPI</span></div>
         <a class="plink" href="https://github.com/Naeemshaikh09" target="_blank">View Case Study →</a>
       </div>
     </div>
@@ -340,11 +364,11 @@ img{max-width:100%;display:block}
       <p style="font-size:11px;color:var(--muted);max-width:300px">A combination of modern frameworks, libraries and tools that help me build scalable and efficient applications.</p>
     </div>
     <div class="tools-grid">
-      <div class="tbox"><div class="tbox-h"><i>◧</i><b>Frontend</b></div><div class="chips"><span class="chip">React.js</span><span class="chip">Next.js</span><span class="chip">Redux Toolkit</span><span class="chip">Tailwind CSS</span><span class="chip">Bootstrap</span></div></div>
-      <div class="tbox"><div class="tbox-h"><i>⬡</i><b>Backend</b></div><div class="chips"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">REST APIs</span><span class="chip">JWT</span><span class="chip">RBAC</span><span class="chip">MVC Architecture</span></div></div>
-      <div class="tbox"><div class="tbox-h"><i>◍</i><b>Database</b></div><div class="chips"><span class="chip">MongoDB</span><span class="chip">Mongoose</span><span class="chip">MySQL</span><span class="chip">Redis</span></div></div>
-      <div class="tbox"><div class="tbox-h"><i>◆</i><b>Tools &amp; Infrastructure</b></div><div class="chips"><span class="chip">Docker</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Postman</span><span class="chip">VS Code</span><span class="chip">Vercel</span><span class="chip">Netlify</span><span class="chip">CI/CD</span></div></div>
-      <div class="tbox"><div class="tbox-h"><i>✦</i><b>Payments &amp; AI</b></div><div class="chips"><span class="chip">Razorpay</span><span class="chip">AI/LLM APIs</span></div></div>
+      <div class="tbox"><div class="tbox-h"><i>◧</i><b>Frontend</b></div><div class="chips"><span class="chip">React.js</span><span class="chip">Next.js</span><span class="chip">Redux Toolkit</span><span class="chip">Tailwind CSS</span><span class="chip">HTML5</span><span class="chip">CSS3</span></div></div>
+      <div class="tbox"><div class="tbox-h"><i>⬡</i><b>Backend</b></div><div class="chips"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">REST APIs</span><span class="chip">JWT</span><span class="chip">RBAC</span><span class="chip">Bcrypt.js</span><span class="chip">MVC</span></div></div>
+      <div class="tbox"><div class="tbox-h"><i>◍</i><b>Database &amp; Data</b></div><div class="chips"><span class="chip">MongoDB</span><span class="chip">Mongoose</span><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span></div></div>
+      <div class="tbox"><div class="tbox-h"><i>◆</i><b>Tools &amp; Infrastructure</b></div><div class="chips"><span class="chip">Docker</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Postman</span><span class="chip">Vercel</span><span class="chip">CI/CD</span></div></div>
+      <div class="tbox"><div class="tbox-h"><i>✦</i><b>Payments &amp; AI</b></div><div class="chips"><span class="chip">Razorpay</span><span class="chip">Stripe</span><span class="chip">AI/LLM APIs</span></div></div>
       <div class="tbox"><div class="tbox-h"><i>⬢</i><b>Core CS</b></div><div class="chips"><span class="chip">Data Structures & Algorithms</span><span class="chip">OOP</span><span class="chip">Database Design</span><span class="chip">API Design</span><span class="chip">Responsive Web Dev</span></div></div>
     </div>
     <div class="card-foot"><div>© 2026 NAEEM SHAIKH</div><div>CODE / BUILD / IMPROVE</div></div>
@@ -388,7 +412,7 @@ img{max-width:100%;display:block}
       </div>
       <div class="course">
         <h4><i style="width:18px;height:18px;display:grid;place-items:center;color:var(--mint)">🏆</i> Certifications & Achievements</h4>
-        <ul><li>Full Stack Web Development Certification</li><li>SunHacks International Hackathon — Participant</li></ul>
+        <ul><li>Full Stack Web Development Certification</li><li>SunHacks International Hackathon — Participant</li><li>SIH Smart India Hackathon - Participant</li></ul>
       </div>
     </div>
     <div class="card-foot"><div>© 2026 NAEEM SHAIKH</div><div>CODE / BUILD / IMPROVE</div></div>
