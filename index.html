@@ -4,7 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Naeem Shaikh - Software Engineer</title>
-<meta name="description" content="Naeem Shaikh — Full-Stack Developer from Nashik. Building scalable systems with React, Next.js, Node.js.">
+<meta name="description" content="Naeem Shaikh - backend-focused full-stack developer building reliable APIs, AI-powered applications and scalable software systems.">
+<meta name="author" content="Naeem Shaikh">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#050707">
+<link rel="canonical" href="https://naeemshaikh09.github.io/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Naeem Shaikh - Software Engineer">
+<meta property="og:description" content="Backend-focused full-stack developer building reliable APIs, AI-powered applications and scalable software systems.">
+<meta property="og:url" content="https://naeemshaikh09.github.io/portfolio/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Naeem Shaikh - Software Engineer">
+<meta name="twitter:description" content="Backend-focused full-stack developer building reliable APIs, AI-powered applications and scalable software systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -107,6 +118,9 @@ img{max-width:100%;display:block}
 .loc i{color:var(--mint)}
 .desc{font-size:11.8px;line-height:1.65;color:var(--muted);margin-top:14px;max-width:360px}
 .contact{margin-top:16px;display:grid;gap:8px}
+.hero-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.resume-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 12px;border-radius:999px;background:var(--mint);color:#032018;font-size:11px;font-weight:800}
+.resume-btn.secondary{background:transparent;color:var(--mint);border:1px solid var(--mint-border)}
 .cline{display:flex;gap:8px;align-items:center;font-size:11.5px;color:var(--muted)}
 .cline i{width:14px;height:14px;display:grid;place-items:center;color:var(--mint)}
 .soc{display:flex;gap:14px;margin-top:4px}
@@ -173,6 +187,7 @@ img{max-width:100%;display:block}
 .ptags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .ptag{font-family:'JetBrains Mono',monospace;font-size:9px;padding:4px 6px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--muted);border-radius:999px}
 .plink{margin-top:8px;display:inline-flex;gap:4px;font-size:11px;color:var(--mint);font-weight:600}
+.plink:hover,.resume-btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
 
 /* TOOLS */
 .tools-head{padding:16px 20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -252,6 +267,18 @@ img{max-width:100%;display:block}
 .lightbox-close{position:absolute;top:18px;right:20px;width:36px;height:36px;border:1px solid var(--mint-border);background:#0A0F0E;color:var(--ink);border-radius:50%;font-size:18px;cursor:pointer}
 @media(max-width:600px){.lightbox{padding:12px}.lightbox-stage{height:86vh}.lightbox-image-wrap{padding:6px}.lightbox-close{top:12px;right:12px}}
 </style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Person",
+  "name":"Naeem Shaikh",
+  "jobTitle":"Software Engineer",
+  "url":"https://naeemshaikh09.github.io/portfolio/",
+  "email":"mailto:naeemshaikh09sss@gmail.com",
+  "address":{"@type":"PostalAddress","addressLocality":"Nashik","addressRegion":"Maharashtra","addressCountry":"IN"},
+  "sameAs":["https://github.com/Naeemshaikh09","https://www.linkedin.com/in/shaikh-naeem-6b619b400"]
+}
+</script>
 </head>
 <body>
 <div id="progress"></div>
@@ -271,7 +298,8 @@ img{max-width:100%;display:block}
       <div class="hero-lower">
         <div class="hero-left">
           <div class="loc"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6a2.5 2.5 0 010 5.5z"/></svg></i> Nashik, Maharashtra, India</div>
-          <p class="desc">I build scalable full-stack applications and backend systems using modern technologies. Passionate about creating clean code, solving real problems and building products that make an impact.</p>
+          <p class="desc">Backend-focused full-stack developer building reliable APIs, AI-powered applications and scalable software systems with modern web technologies.</p>
+          <div class="hero-actions"><a class="resume-btn" href="assets/Naeem-Shaikh-Resume.pdf" download>Download Resume ↓</a><a class="resume-btn secondary" href="#projects">View Projects →</a></div>
           <div class="contact">
             <div class="cline"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4z"/><path d="M4 7l8 6 8-6"/></svg></i><a href="mailto:naeemshaikh09sss@gmail.com">naeemshaikh09sss@gmail.com</a></div>
             <div class="cline"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.12 1.2.4 2.38.83 3.5a2 2 0 01-.57 2.11L8.09 10.6a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.57c1.12.43 2.3.71 3.5.83A2 2 0 0122 17v-.08z"/></svg></i><a href="tel:+917058133209">+91-7058133209</a></div>
@@ -335,34 +363,34 @@ img{max-width:100%;display:block}
     <div class="proj-grid">
       <div class="pcard featured">
         <div class="pnum">01</div><h3>MindGuard AI</h3><em>AI-Powered Mental Health SaaS Platform</em>
-        <div class="pshot"><img src="assets/mindguard-dashboard.png" alt="MindGuard AI dashboard"></div>
+        <div class="pshot"><img src="assets/mindguard-dashboard.png" alt="MindGuard AI dashboard" loading="lazy" decoding="async"></div>
         <p class="pdesc">Built REST APIs for AI-assisted chat, therapist booking and Razorpay payment workflows. Implemented JWT authentication, RBAC, rate limiting, database indexing, Redis caching, Docker and CI/CD workflows.</p>
         <div class="ptags"><span class="ptag">Next.js</span><span class="ptag">Node.js</span><span class="ptag">Express</span><span class="ptag">MongoDB</span><span class="ptag">Redis</span><span class="ptag">Docker</span><span class="ptag">Razorpay</span></div>
-        <a class="plink" href="https://github.com/Naeemshaikh09" target="_blank">View Case Study →</a>
+        <a class="plink" href="https://github.com/Naeemshaikh09" target="_blank" rel="noopener noreferrer">Explore GitHub →</a>
       </div>
       <div class="pcard">
         <div class="pnum">02</div><h3>National Material Identity Platform</h3><em>Smart India Hackathon - Enterprise Material Harmonization</em>
-        <div class="pshot"><img src="assets/material-identity-dashboard.png" alt="National Material Identity Platform dashboard"></div>
+        <div class="pshot"><img src="assets/material-identity-dashboard.png" alt="National Material Identity Platform dashboard" loading="lazy" decoding="async"></div>
         <p class="pdesc">Collaborated on a platform for standardized material codes, AI-assisted attribute extraction and duplicate prevention.</p>
         <div class="ptags"><span class="ptag">React.js</span><span class="ptag">TypeScript</span><span class="ptag">Python</span><span class="ptag">FastAPI</span><span class="ptag">PostgreSQL</span></div>
-        <a class="plink" href="https://github.com/Naeemshaikh09" target="_blank">View Case Study →</a>
+        <a class="plink" href="https://github.com/Naeemshaikh09" target="_blank" rel="noopener noreferrer">Explore GitHub →</a>
       </div>
       <div class="pcard">
         <div class="pnum">03</div><h3>Intelligent RBAC to ABAC Migration</h3><em>Final-Year Project - Ongoing</em>
         <div class="abac-gallery">
-          <div class="abac-shot"><div class="abac-shot-label">01 / Models</div><img src="assets/abac-models.png" alt="ABAC Miner model comparison dashboard"></div>
-          <div class="abac-shot"><div class="abac-shot-label">02 / Metrics</div><img src="assets/abac-metrics.png" alt="ABAC Miner policy validation metrics dashboard"></div>
+          <div class="abac-shot"><div class="abac-shot-label">01 / Models</div><img src="assets/abac-models.png" alt="ABAC Miner model comparison dashboard" loading="lazy" decoding="async"></div>
+          <div class="abac-shot"><div class="abac-shot-label">02 / Metrics</div><img src="assets/abac-metrics.png" alt="ABAC Miner policy validation metrics dashboard" loading="lazy" decoding="async"></div>
         </div>
         <p class="pdesc">Exploring supervised machine learning to migrate role-based permissions into attribute-based access policies and reduce manual policy configuration.</p>
         <div class="ptags"><span class="ptag">Supervised ML</span><span class="ptag">RBAC</span><span class="ptag">ABAC</span><span class="ptag">Access Control</span></div>
-        <a class="plink" href="https://github.com/Naeemshaikh09" target="_blank">View Case Study →</a>
+        <a class="plink" href="https://github.com/Naeemshaikh09" target="_blank" rel="noopener noreferrer">Explore GitHub →</a>
       </div>
       <div class="pcard">
         <div class="pnum">04</div><h3>Q-Diagnose</h3><em>Hybrid Quantum-Classical ML Platform</em>
-        <div class="pshot"><img src="assets/q-diagnose-dashboard.png" alt="Q-Diagnose biomedical model evaluation dashboard"></div>
+        <div class="pshot"><img src="assets/q-diagnose-dashboard.png" alt="Q-Diagnose biomedical model evaluation dashboard" loading="lazy" decoding="async"></div>
         <p class="pdesc">Developed React interfaces and reusable dashboard components for biomedical dataset exploration and comparative model evaluation.</p>
         <div class="ptags"><span class="ptag">React.js</span><span class="ptag">Vite</span><span class="ptag">Python</span><span class="ptag">FastAPI</span></div>
-        <a class="plink" href="https://github.com/Naeemshaikh09" target="_blank">View Case Study →</a>
+        <a class="plink" href="https://github.com/Naeemshaikh09" target="_blank" rel="noopener noreferrer">Explore GitHub →</a>
       </div>
     </div>
     <div class="card-foot"><div>© 2026 NAEEM SHAIKH</div><div>CODE / BUILD / IMPROVE</div></div>
@@ -415,8 +443,8 @@ img{max-width:100%;display:block}
     <div class="edu">
       <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><div><div class="kicker">Education</div><h2 style="font-family:'Space Grotesk',sans-serif;font-size:20px">My Education</h2></div><div style="font-size:10px;color:var(--muted);text-align:right">Learning never stops,<br>it’s a continuous process.</div></div>
       <div class="edu-grid" style="margin-top:12px">
-        <div class="eblock"><div style="display:flex;gap:10px;align-items:center"><i style="width:28px;height:28px;border:1px solid var(--mint-dim);background:rgba(124,240,181,.08);border-radius:6px;display:grid;place-items:center;color:var(--mint)">🎓</i><div><h4>B.Tech — Computer Engineering</h4><p>Expected 2027<br>CGPA: 7.8</p></div></div></div>
-        <div class="eblock"><div style="display:flex;gap:10px;align-items:center"><i style="width:28px;height:28px;border:1px solid var(--mint-dim);background:rgba(124,240,181,.08);border-radius:6px;display:grid;place-items:center;color:var(--mint)">🎓</i><div><h4>Diploma — Computer Science</h4><p>77.37%</p></div></div></div>
+        <div class="eblock"><div style="display:flex;gap:10px;align-items:center"><i style="width:28px;height:28px;border:1px solid var(--mint-dim);background:rgba(124,240,181,.08);border-radius:6px;display:grid;place-items:center;color:var(--mint)">🎓</i><div><h4>B.Tech — Computer Engineering</h4><p>Sandip Institute of Technology &amp; Research Centre, Nashik<br>Expected 2027 · CGPA: 7.8</p></div></div></div>
+        <div class="eblock"><div style="display:flex;gap:10px;align-items:center"><i style="width:28px;height:28px;border:1px solid var(--mint-dim);background:rgba(124,240,181,.08);border-radius:6px;display:grid;place-items:center;color:var(--mint)">🎓</i><div><h4>Diploma — Computer Science</h4><p>Amrutvahini College of Engineering, Sangamner<br>77.37%</p></div></div></div>
       </div>
       <div class="course">
         <h4><i style="width:18px;height:18px;display:grid;place-items:center;color:var(--mint)">📖</i> Relevant Coursework</h4>
